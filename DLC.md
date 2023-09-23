@@ -14,9 +14,7 @@ Na het gesprek is Milan met ons groepje gelijk gaan analyseren hoe wij dit proje
 _ Debriefing _
 
 De opdrachtgever had al een bestaande design, Wij hebben dit verdeeld per section zodat wij los aan onze eigen sections konden werken.
-
-<img width="430" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/ccff6cfb-a949-49c5-86e8-caff1b043012">
-Een screenshot van het Figma bestand dat wij hebben gemaakt om de taken te verdelen. 
+IMGGGGGG
 
 Aan de hand van het verdeelde werk heeft Milan een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
