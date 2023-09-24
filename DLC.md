@@ -14,7 +14,9 @@ Na het gesprek is Milan met ons groepje gelijk gaan analyseren hoe wij dit proje
 _ Debriefing _
 
 De opdrachtgever had al een bestaande design, Wij hebben dit verdeeld per section zodat wij los aan onze eigen sections konden werken.
-IMGGGGGG
+
+<img width="421" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/82778e86-4746-4c25-8574-19c6ad24f52f">
+<img width="398" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/b1a01731-bb61-41db-91a2-69cc8e5b6f9f">
 
 Aan de hand van het verdeelde werk heeft Milan een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
@@ -25,24 +27,22 @@ _ Hier een screenshot van het gemaakte project board. _
 
 De opdrachtgever heeft tijdens het gesprek uitgelegd dat het ontwerp wat zij hebben gemaakt vast stond en wij dit na konden maken maar dan met code. Aan ons was om animaties toe te passen en verschillende hover states aan de pagina mee te geven. Voor mijn onderdelen stond er al een ontwerp klaar. Hier in merkte ik op dat er veel info was wat zichzelf herhaalde. Mijn idee was om voor de legends een headless cms op te zetten zodat het beheren en tonen van de spelers eenvoudig gemaakt kan worden. Om te starten heb ik op basis van de bestaange gegevens uit het figma bestand een schets gemaakt van een datamodel.
 
-IMGGGGG
-figma 
-datamodel
+![WhatsApp Image 2023-09-25 at 1 05 32 AM](https://github.com/NBadeloe/proof-of-concept/assets/48018083/c0271898-ff92-43a9-913a-a06b3b892414)
+
+Na feedback heb ik er voor gekozen om de news content uit de repo te halen omdat het voor nu statisch ingeladen kan worden
+
+![WhatsApp Image 2023-09-25 at 1 05 33 AM](https://github.com/NBadeloe/proof-of-concept/assets/48018083/6e02ba66-c718-4104-8d68-1ef19be83737)
 
 
+# Bouwen
+Voor mijn onderdelen was het heel vanzelf sprekened om de kaartjes in een carousel te zetten. De html code van de [legends section](https://github.com/NBadeloe/proof-of-concept/blob/000e4ef3043e7094563e2d0a8d952ff65cab647a/index.html#L139) en [stay up to date section](https://github.com/NBadeloe/proof-of-concept/blob/000e4ef3043e7094563e2d0a8d952ff65cab647a/index.html#L287) staan publiek op github, net als de [css](https://github.com/NBadeloe/proof-of-concept/blob/000e4ef3043e7094563e2d0a8d952ff65cab647a/style.css#L567). Zoals eerder vernoemd heeft een onderdeel herhalende info. Daarom heb ik voor de spelers een prismic repo aan gemaak zodat dit gerenderd kan worden uit de api van prismic. Het inladen via prismic kan voordelen hebben in bijv de laadtijd van een website. 
 
-_Hier zie je het aangeleverde Figma bestand dat de opdrachtgever heeft gestuurd. _
+Voor meer uileg over prismic check [Intergreren](#intergreren)
 
-
-# Bouwen :construction_worker:
-Voor mijn onderdelenn was het heel vanzelf sprekened om de kaartjes in een carousel te zetten. deze code is HIER te bekijken. Zoals eerder vernoemd heeft een onderdeel herhalende info. Daarom heb ik voor de spelers een prismic repo aan gemaak zodat dit gerenderd kan worden uit de api van prismic. Het inladen via prismic kan voordelen hebben in bijv de laadtijd van een website. 
-
-Omdat ik al eerder met prismic heb gewerkt en er een interesse was vanuit de groep 
 # Integreren 
-De opdrachtgever wilde dit project graag koppelen aan een CMS. In eerste instantie dachten wij dat die niet haalbaar was, toch hebben wij ervoor gekozen dit te proberen om hiermee te kunnen oefenen. Nandita heeft een Prismic opgezet waar de data ingezet kan worden die de opdrachtgever dan later daar zelf aan kan passen. Zij heeft ons meegenomen in het proces van de Prismic opzetten en dat te koppelen in onze website. 
+De opdrachtgever wilde dit project graag koppelen aan een CMS. In eerste instantie dachten wij dat die niet haalbaar was, toch hebben wij ervoor gekozen dit te proberen om hiermee te kunnen oefenen. Ik heb een Prismic opgezet waar de data ingezet kan worden die de opdrachtgever dan later daar zelf aan kan passen. Ik heb mijn teamgenoten meegenomen in het proces van de Prismic opzetten en dat te koppelen in onze website. 
 
-[Foto nandita uitleg]
-
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/07c457be-f020-45cc-a321-cb5085da64ce)
 Door gebruik te maken van deze code kunnen wij uit de Prismic de content halen die daar in wordt gezet. 
 
 ```Javascript
@@ -57,7 +57,7 @@ const init = async () => {
 ``` 
 
 
-# Testen :sparkles:
+# Testen 
 Omdat wij met z'n vieren samen werkten heb ik bij iedere keer dat er code werd gepusht de website getest. Er zijn veel conflicten geweest die onderdelen op de website stuk lieten gaan. Door iedere keer de hele website grondig te testen als er code werd toegevoegd heb ik veel stukken code kunnen fixen. 
 
 Ook heb ik de code door de HTML validator gedaan. Hieruit kwamen redelijk wat problemen. 
