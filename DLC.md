@@ -13,6 +13,8 @@ Na het gesprek is Milan met ons groepje gelijk gaan analyseren hoe wij dit proje
 <img width="502" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/3829f7c1-a53b-4ecc-a514-1443b739257d"> <br>
 _ Debriefing _
 
+## Opgeleverde design
+
 De opdrachtgever had al een bestaande design, Wij hebben dit verdeeld per section zodat wij los aan onze eigen sections konden werken.
 
 <img width="421" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/82778e86-4746-4c25-8574-19c6ad24f52f">
