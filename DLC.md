@@ -20,6 +20,12 @@ De opdrachtgever had al een bestaande design, Wij hebben dit verdeeld per sectio
 <img width="421" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/82778e86-4746-4c25-8574-19c6ad24f52f">
 <img width="398" alt="image" src="https://github.com/milanrolie/proof-of-concept/assets/112857190/b1a01731-bb61-41db-91a2-69cc8e5b6f9f">
 
+Ik heb voor de volgende onderdelen gekozen
+
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/6b567694-acc1-49e8-9b1d-d42def4670a9)
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/50ecb65b-5a88-4731-9c38-cbf80310405f)
+
+
 ## projectboard
 Aan de hand van het verdeelde werk heeft Milan een project board gemaakt om de taken verder onder te verdelen binnen het groepje. 
 
