@@ -54,6 +54,8 @@ De opdrachtgever wilde dit project graag koppelen aan een CMS. In eerste instant
 ![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/07c457be-f020-45cc-a321-cb5085da64ce)
 Door gebruik te maken van deze code kunnen wij uit de Prismic de content halen die daar in wordt gezet. 
 
+## Code prismic connectie
+
 ```Javascript
 const repositoryName = 'projectink'
 const accessToken = 'MC5aSTNldEJVQUFDb0FCNFFt.dSHvv71CND8t77-977-977-9Mzp377-9fjTvv73vv73vv73vv73vv73vv73vv71G77-977-9GO-_ve-_vWrvv718'
