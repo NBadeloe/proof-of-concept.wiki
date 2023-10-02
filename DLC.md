@@ -66,6 +66,10 @@ const client = prismic.createClient(repositoryName, { accessToken })
 const init = async () => {
     const players = await client.getAllByType('spelers')
 ``` 
+## prismic repo
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/b84422d4-34a7-4320-87f5-825f504e853b)
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/5569acd5-b74d-4f16-aa8e-9bd4fcc4def8)
+![image](https://github.com/NBadeloe/proof-of-concept/assets/48018083/7103ce40-f3b2-49f3-963d-09cfaaaf75b3)
 
 
 # Testen 
